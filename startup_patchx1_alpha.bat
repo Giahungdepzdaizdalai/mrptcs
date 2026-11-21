@@ -120,8 +120,7 @@ exit
 cls
 title yt-dlp (setup)
 echo Downloading... Please wait^^!
-::https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/latest/download/yt-dlp.exe  migration planned
-if "%ydurl%" == "" (set ydurl=https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe&set defaultyd=1)
+if "%ydurl%" == "" (set ydurl=https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/latest/download/yt-dlp.exe&set defaultyd=1)
 if "%ytdp%" == "" (set ytdp=%~dp0\yt-dlp.exe&set defaultpt=1)
 bitsadmin /transfer "ytdlpdownloader%random%" /download /priority FOREGROUND "%ydurl%" "%ytdp%"
 if %errorlevel% neq 0 goto error
@@ -153,7 +152,7 @@ exit
 cls
 title yt-dlp (*)
 echo Set up configuration:
-if "%ydurl%" == "" (echo: Download URL: Default - https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp.exe) ELSE (echo: Download URL: %ydurl%)
+if "%ydurl%" == "" (echo: Download URL: Default - https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/latest/download/yt-dlp.exe) ELSE (echo: Download URL: %ydurl%)
 if "%ytdp%" == "" (echo: Target PATH: Default - %~dp0\yt-dlp.exe) ELSE (echo: Target PATH: %ytdp%)
 echo.
 echo -----------------------------------------------------------------------------------------------------------------------

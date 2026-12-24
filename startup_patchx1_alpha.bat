@@ -16,7 +16,7 @@
 :: It is also recommended to use nightly builds as it provide faster update
 set ydurl=
 set ytdp=
-set ffmPath=C:\Users\giahu\Downloads\Compressed\ffmpeg-master-latest-win64-gpl\bin
+set ffmPath=
 set ytdlPath=
 set override_ffmpeg_check=0
 
